@@ -1,5 +1,6 @@
 # Data-Driven Insights for Digital Marketing Campaigns
 
+**Author:** Pooja Ammasi  
 **Role:** Digital Marketing Account Manager / Consultant  
 **Tools:** Microsoft Excel, Power BI Desktop  
 **Domain:** Digital Marketing & E-Commerce Analytics  
@@ -34,16 +35,6 @@
 ```text
 digital-marketing-ga4-analysis/
 ├── README.md
-├── data/
-│   └── Digital_Marketing_GA_DataSet.xlsx
-├── powerbi/
-│   ├── Digital_marketing_analysis.pbix
-│   └── screenshots/
-├── report/
-│   └── Digital_Marketing_Campaign_Insights_Report.docx
-└── presentation/
-    └── GA4_Marketing_Insights_Deck.pptx
----
-
-## Author
-**Pooja Ammasi**
+├── Digital_Marketing_GA_DataSet.xlsx
+├── Digital_marketing_analysis.pbix
+└── Digital_Marketing_Campaign_Insights_Report.docx
