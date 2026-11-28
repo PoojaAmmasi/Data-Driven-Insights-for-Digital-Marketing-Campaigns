@@ -30,12 +30,20 @@
 ---
 
 ## Repository Structure
-* `data/Digital_Marketing_GA_DataSet.xlsx` — Cleaned GA4 dataset, engineered KPI columns, and PivotTable exploratory analysis (`Sheet2`).
-* `powerbi/Digital_marketing_analysis.pbix` — Interactive multi-page Power BI dashboard (*Overview*, *Acquisition*, *Engagement & Content*, *Audience*).
-* `report/Digital_Marketing_Campaign_Insights_Report.docx` — Full written insights report, governance summary, and limitations.
-* `presentation/GA4_Marketing_Insights_Deck.pptx` — Executive stakeholder presentation deck.
 
+```text
+digital-marketing-ga4-analysis/
+├── README.md
+├── data/
+│   └── Digital_Marketing_GA_DataSet.xlsx
+├── powerbi/
+│   ├── Digital_marketing_analysis.pbix
+│   └── screenshots/
+├── report/
+│   └── Digital_Marketing_Campaign_Insights_Report.docx
+└── presentation/
+    └── GA4_Marketing_Insights_Deck.pptx
 ---
 
 ## Author
-**Pooja Ammasi**  
+**Pooja Ammasi**
